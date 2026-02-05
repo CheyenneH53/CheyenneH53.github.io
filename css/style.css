@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(192, 249, 230);
+}
+
+h1{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img{
+    max-height: 500px;
+    
+}
